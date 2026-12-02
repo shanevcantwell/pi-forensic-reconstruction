@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented here.
 
-## [1.0.0] - Unreleased
+## [1.0.0] - 2026-12-02
 
 - Prepared a source-first repository whose root is the `forensic-reconstruction` Pi skill.
 - Added the script-first unified CLI, forensic bundle schema, context inventory, and synthetic public tests.
