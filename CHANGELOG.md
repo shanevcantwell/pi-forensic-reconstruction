@@ -9,4 +9,4 @@ All notable changes to this project will be documented here.
 - Added portable installation, privacy, architecture, development, security, and release documentation.
 - Added release and machine-contract reporting through `forensic_reconstruction.py --version`.
 
-This entry describes a local release candidate. It does not claim that a release has been published.
+This entry describes a public release candidate. It does not claim that `v1.0.0` has been released.

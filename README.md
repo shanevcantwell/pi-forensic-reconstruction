@@ -90,14 +90,12 @@ Clone the source or unpack a future release archive into a stable directory.
 The resulting directory itself is the skill:
 
 ```bash
-git clone https://example.invalid/your-account/pi-forensic-reconstruction.git \
+git clone https://github.com/shanevcantwell/pi-forensic-reconstruction.git \
   "$HOME/src/pi-forensic-reconstruction"
 python3 "$HOME/src/pi-forensic-reconstruction/forensic_reconstruction.py" --version
 ```
 
-The URL is a placeholder; use the eventual public repository URL. A release
-archive requires no build or package installation. Unpack it and run the same
-root script.
+A release archive requires no build or package installation. Unpack it and run the same root script. Until `v1.0.0` is tagged, clone `main` only for release-candidate evaluation.
 
 Expose either installation to Pi under the compatible skill name:
 
@@ -107,8 +105,7 @@ ln -s "$HOME/src/pi-forensic-reconstruction" \
   "$HOME/.pi/agent/skills/forensic-reconstruction"
 ```
 
-Release preparation and publication are separate actions. This documentation
-does not claim a release exists.
+Repository publication and a versioned release are separate actions. This documentation does not claim that `v1.0.0` has been released.
 
 ## Quick start
 
