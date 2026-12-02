@@ -1,0 +1,69 @@
+{
+  "title": "forensic-reconstruction completed run bundle",
+  "schema_version": 3,
+  "required": [
+    {"path": "00-scope-and-method.md", "allow_empty": false},
+    {"path": "00-repos.txt", "allow_empty": false},
+    {"path": "00-search-terms.txt", "allow_empty": false},
+    {"path": "00-subject-files.txt", "allow_empty": true},
+    {"path": "01-git-window.jsonl", "allow_empty": true},
+    {"path": "01-git-evidence.md", "allow_empty": false},
+    {"path": "02-candidates.jsonl", "allow_empty": true},
+    {"path": "02-session-evidence.md", "allow_empty": false},
+    {"path": "03-selected-sessions.txt", "allow_empty": true},
+    {"path": "03-excluded-candidates.txt", "allow_empty": true},
+    {"path": "03-recovery-decisions.tsv", "allow_empty": false},
+    {"path": "04-recovery-index.tsv", "allow_empty": false},
+    {"path": "05-timeline.jsonl", "allow_empty": false},
+    {"path": "06-stat.tsv", "allow_empty": true},
+    {"path": "07-findings.tsv", "allow_empty": false},
+    {"path": "segments.json", "allow_empty": false},
+    {"path": "segments.md", "allow_empty": false},
+    {"path": "REPORT.md", "allow_empty": false},
+    {"path": "README.md", "allow_empty": false}
+  ],
+  "required_globs": [
+    {"pattern": "01-git-origin*.jsonl", "minimum": 1, "allow_empty": true}
+  ],
+  "selected_sessions": {
+    "list": "03-selected-sessions.txt",
+    "candidates": "02-candidates.jsonl",
+    "excluded": "03-excluded-candidates.txt",
+    "exclusion_schema_version": 1,
+    "chronology_template": "04-session-{index}.chrono.jsonl",
+    "error_template": "04-session-{index}.err"
+  },
+  "recovery": {
+    "decisions": "03-recovery-decisions.tsv",
+    "index": "04-recovery-index.tsv",
+    "diagnostic_template": "04-recovery-{index}.jsonl"
+  },
+  "segmentation": {
+    "json": "segments.json",
+    "markdown": "segments.md",
+    "id_pattern": "seg-[a-z0-9][a-z0-9-]*",
+    "no_sessions_marker": "# Segmentation\n- No selected sessions."
+  },
+  "findings": {
+    "path": "07-findings.tsv",
+    "header": [
+      "finding_id",
+      "kind",
+      "severity",
+      "report_surface",
+      "statement",
+      "evidence_pointer",
+      "supports",
+      "notes"
+    ],
+    "kind_pattern": "[a-z][a-z0-9_-]*",
+    "severity_pattern": "[a-z][a-z0-9_-]*",
+    "report_surfaces": ["required", "optional", "internal"],
+    "empty_notes_marker": "-",
+    "report": "REPORT.md",
+    "finding_heading": "Key Findings & Contradictions",
+    "gap_heading": "Gaps in the Record",
+    "no_findings_marker": "- No findings.",
+    "no_gaps_marker": "- No gaps."
+  }
+}

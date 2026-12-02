@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Coverage
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Local forensic outputs
+forensic-runs/
+runs/
+context/
+*.chrono.jsonl
+*.err
+forensic-tool.json
+01-git-*.jsonl
+02-candidates.jsonl
+03-selected-sessions.txt
+03-excluded-candidates.txt
+03-recovery-decisions.tsv
+04-recovery-*.jsonl
+05-timeline.jsonl
+06-stat.tsv
+07-findings.tsv
+segments.json
+segments.md
+REPORT.md
+
+# Transactional and interrupted-publication artifacts
+*.lock
+.*.lock
+*.pending
+.*.pending
+*.rollback-*/
+.*.stage-*/
+.*.staging-*/
+*.tmp
+.*.tmp
